@@ -8,7 +8,7 @@ from PyQt6.QtWidgets import (QApplication, QMainWindow, QWidget, QLabel,
 app = QApplication(sys.argv)
 ventana = QMainWindow()
 ventana.setWindowTitle("Registro de Socios")
-ventana.resize(700, 700)
+ventana.resize(750, 650)
 contenedor = QWidget()
 columna = QVBoxLayout()
 
